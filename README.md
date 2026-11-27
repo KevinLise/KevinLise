@@ -6,7 +6,7 @@
 
 ### Sobre mí
 
-Desarrollo software orientado a la automatización. Diseño agentes que trabajan sobre **RAG**: conecto modelos, documentos y flujos para que las tareas repetitivas se resuelvan solas. Mi enfoque es entender el proceso, diseñar la solución y orquestar las herramientas de IA.
+Desarrollo software con enfoque en automatización. Diseño agentes que trabajan sobre **RAG**: conecto modelos, documentos y flujos para que las tareas repetitivas se resuelvan solas. Mi enfoque es entender el proceso, diseñar la solución y orquestar las herramientas de IA.
 
 Uso la IA como mi principal herramienta de trabajo. También diseño: me importa cómo se ve y cómo se siente el producto, desde la interfaz hasta la documentación.
 
