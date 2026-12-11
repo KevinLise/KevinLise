@@ -1,28 +1,28 @@
 ### Hola, soy Kevin Escorcia 👋
 
-**Desarrollo de Software · Automatización con IA** | Colombia 🇨🇴
+**Desarrollador Full Stack** | Colombia 🇨🇴
 
 ---
 
 ### Sobre mí
 
-Desarrollo software con enfoque en automatización. Diseño agentes que trabajan sobre **RAG**: conecto modelos, documentos y flujos para que las tareas repetitivas se resuelvan solas. Mi enfoque es entender el proceso, diseñar la solución y orquestar las herramientas de IA.
+Desarrollador full stack. Construyo aplicaciones web completas, desde la interfaz hasta la base de datos: frontend con React, Vue y Tailwind CSS, backends con Python y FastAPI, y bases de datos como PostgreSQL. Sumo funcionalidades con IA cuando el proyecto lo necesita.
 
-Uso la IA como mi principal herramienta de trabajo. También diseño: me importa cómo se ve y cómo se siente el producto, desde la interfaz hasta la documentación.
-
----
-
-### En qué trabajo
-
-- 🤖 Agentes de IA sobre RAG
-- ⚙️ Automatización de procesos
-- 📄 Extracción de documentos con OCR + LLM local
-- 🎨 Diseño de producto e interfaces
+Busco prácticas, proyectos freelance o un equipo donde pueda aportar de punta a punta y seguir creciendo.
 
 ---
 
-### Herramientas
+### Stack Tecnológico
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -35,7 +35,7 @@ Uso la IA como mi principal herramienta de trabajo. También diseño: me importa
 | Proyecto | Descripción | Stack |
 |----------|-------------|-------|
 | 🤖 [**Academia AI Assistant**](https://github.com/KevinLise/Version2.0) | Sistema de atención al cliente con IA (RAG + FastAPI + Qdrant) | Python, FastAPI, RAG |
-| 📄 [**Cuadre IQ**](https://github.com/KevinLise/Report_De_Recibo) | Extractor y reconciliador de facturas con OCR + LLM local | Python, Ollama, OCR |
+| 📄 [**Cuadre IQ**](https://github.com/KevinLise/Report_De_Recibo) | Extractor y reconciliador de facturas con OCR + LLM local | Python, React, Ollama |
 | 💰 [**GastoSmart**](https://github.com/KevinLise/gestor-gastos) | Gestor de gastos personales con dashboard y divisas · [demo](https://gestor-gastos-five-beta.vercel.app) | React, Vite, Chart.js |
 | 📦 [**StockSmart**](https://github.com/KevinLise/Frontend_Proyecto_integrador) | SPA de inventario sin frameworks | JavaScript, Tailwind |
 
